@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>All Missions - Bags</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Cosmic background elements -->
+<div class="stars"></div>
+<div class="stars2"></div>
+
+<!-- TOP TICKER BAR -->
+<div class="top-ticker-bar" id="topTicker">
+  <div class="ticker-container">
+    <div class="ticker-scroll" id="tickerScroll">
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=32&h=32&fit=crop" class="ticker-avatar" alt="Sofia">
+        <span class="ticker-name">SOFIA</span>
+        <span class="ticker-change up">+7.2%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=32&h=32&fit=crop" class="ticker-avatar" alt="ImpactEDU">
+        <span class="ticker-name">EDUMK</span>
+        <span class="ticker-change up">+6.5%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=32&h=32&fit=crop" class="ticker-avatar" alt="Alice">
+        <span class="ticker-name">ALICE</span>
+        <span class="ticker-change up">+6.4%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=32&h=32&fit=crop" class="ticker-avatar" alt="Kenya">
+        <span class="ticker-name">KENYA</span>
+        <span class="ticker-change up">+8.0%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=32&h=32&fit=crop" class="ticker-avatar" alt="Health">
+        <span class="ticker-name">HEALTH</span>
+        <span class="ticker-change up">+3.1%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=32&h=32&fit=crop" class="ticker-avatar" alt="Relief">
+        <span class="ticker-name">RELIEF</span>
+        <span class="ticker-change up">+5.0%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=32&h=32&fit=crop" class="ticker-avatar" alt="Creative">
+        <span class="ticker-name">ARTS</span>
+        <span class="ticker-change up">+4.2%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=32&h=32&fit=crop" class="ticker-avatar" alt="Environment">
+        <span class="ticker-name">ECO</span>
+        <span class="ticker-change up">+6.8%</span>
+      </a>
+      <!-- Duplicate -->
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=32&h=32&fit=crop" class="ticker-avatar" alt="Sofia">
+        <span class="ticker-name">SOFIA</span>
+        <span class="ticker-change up">+7.2%</span>
+      </a>
+      <a href="#" class="ticker-item">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=32&h=32&fit=crop" class="ticker-avatar" alt="ImpactEDU">
+        <span class="ticker-name">EDUMK</span>
+        <span class="ticker-change up">+6.5%</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="app">
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-left">
+    <img src="https://bags.fm/assets/images/bags-icon.png" alt="Bags" class="logo-img" />
+  </div>
+
+  <div class="nav-search">
+    <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="11" cy="11" r="8"></circle>
+      <path d="m21 21-4.35-4.35"></path>
+    </svg>
+    <input type="text" placeholder="Search by CA or Ticker" class="search-input" />
+  </div>
+
+  <div class="nav-right">
+    <a href="index.html" class="nav-link">Home</a>
+    <a class="nav-link">100k Challenge</a>
+    <a class="nav-link">How it Works</a>
+    <button class="new-coin-btn">New Coin</button>
+    <button class="login-btn">Log In</button>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<section class="page-header-simple">
+  <a href="index.html" class="back-link">← Back to Home</a>
+  <h2>All Missions (247)</h2>
+</section>
+
+<!-- MISSIONS TABLE -->
+<section class="discover">
+  <div class="discover-head">
+    <h2>Missions</h2>
+    <div class="category-filters" id="categoryFilters">
+      <button class="category-btn active" data-filter="trending">Trending</button>
+      <button class="category-btn" data-filter="top">Top</button>
+      <button class="category-btn" data-filter="new">New</button>
+    </div>
+  </div>
+
+  <div class="table" id="missionsTable">
+    <div class="row head">
+      <span class="rank-col">#</span>
+      <span class="cause-col">Cause</span>
+      <span class="assigned-col">Assigned To</span>
+      <span class="royalties-col">Royalties</span>
+      <span class="sortable mcap-col" data-sort="mcap">
+        MCap <span class="sort-icon">⇅</span>
+      </span>
+      <span class="sortable backers-col" data-sort="backers">
+        Backers <span class="sort-icon">⇅</span>
+      </span>
+      <span class="sortable price-col" data-sort="price">
+        Price <span class="sort-icon">⇅</span>
+      </span>
+      <span class="sortable change-col" data-sort="change">
+        24h <span class="sort-icon">⇅</span>
+      </span>
+      <span class="action-col"></span>
+    </div>
+
+    <!-- Mission 1 -->
+    <div class="row" data-category="Medical" data-mcap="1200000" data-backers="1928" data-price="0.24" data-change="7.2">
+      <span class="rank-col">1</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop" class="avatar" alt="Sofia">
+        <div>
+          <strong>Medical</strong>
+          <span class="tagline">Sofia Gustafsson · Brain surgery recovery</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        Sofia
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">38%</span>
+      <span class="mcap-col">$1.2M</span>
+      <span class="backers-col">1,928</span>
+      <span class="price-col">$0.24</span>
+      <span class="change-col up">+7.2%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 2 -->
+    <div class="row" data-category="Education" data-mcap="980000" data-backers="2346" data-price="0.18" data-change="5.1">
+      <span class="rank-col">2</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=80&h=80&fit=crop" class="avatar" alt="ImpactEDU">
+        <div>
+          <strong>Education</strong>
+          <span class="tagline">ImpactEDU · Fund schools and open market</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        ImpactEDU
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">50%</span>
+      <span class="mcap-col">$980K</span>
+      <span class="backers-col">2,346</span>
+      <span class="price-col">$0.18</span>
+      <span class="change-col up">+5.1%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 3 -->
+    <div class="row" data-category="Technology" data-mcap="850000" data-backers="3412" data-price="0.15" data-change="6.4">
+      <span class="rank-col">3</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=80&h=80&fit=crop" class="avatar" alt="Alice">
+        <div>
+          <strong>Technology</strong>
+          <span class="tagline">Alice Robertson · Privacy tools for developers</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        Alice
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">45%</span>
+      <span class="mcap-col">$850K</span>
+      <span class="backers-col">3,412</span>
+      <span class="price-col">$0.15</span>
+      <span class="change-col up">+6.4%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 4 -->
+    <div class="row" data-category="Education" data-mcap="720000" data-backers="1923" data-price="0.21" data-change="8.0">
+      <span class="rank-col">4</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=80&h=80&fit=crop" class="avatar" alt="Kenya">
+        <div>
+          <strong>Education</strong>
+          <span class="tagline">Kenya Initiative · Funding schools in Kenya</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        Kenya Edu
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">42%</span>
+      <span class="mcap-col">$720K</span>
+      <span class="backers-col">1,923</span>
+      <span class="price-col">$0.21</span>
+      <span class="change-col up">+8.0%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 5 -->
+    <div class="row" data-category="Healthcare" data-mcap="640000" data-backers="2156" data-price="0.19" data-change="3.1">
+      <span class="rank-col">5</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=80&h=80&fit=crop" class="avatar" alt="Health">
+        <div>
+          <strong>Healthcare</strong>
+          <span class="tagline">Global Health · Medical supplies for communities</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        HealthCare
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">35%</span>
+      <span class="mcap-col">$640K</span>
+      <span class="backers-col">2,156</span>
+      <span class="price-col">$0.19</span>
+      <span class="change-col up">+3.1%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 6 -->
+    <div class="row" data-category="Humanitarian" data-mcap="580000" data-backers="1745" data-price="0.16" data-change="5.0">
+      <span class="rank-col">6</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=80&h=80&fit=crop" class="avatar" alt="Relief">
+        <div>
+          <strong>Humanitarian</strong>
+          <span class="tagline">Relief Fund · Emergency disaster response</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        Relief
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">40%</span>
+      <span class="mcap-col">$580K</span>
+      <span class="backers-col">1,745</span>
+      <span class="price-col">$0.16</span>
+      <span class="change-col up">+5.0%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 7 -->
+    <div class="row" data-category="Arts & Culture" data-mcap="520000" data-backers="2891" data-price="0.13" data-change="4.2">
+      <span class="rank-col">7</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=80&h=80&fit=crop" class="avatar" alt="Creative">
+        <div>
+          <strong>Arts & Culture</strong>
+          <span class="tagline">Creative Collective · Supporting indie artists</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        Creative
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">48%</span>
+      <span class="mcap-col">$520K</span>
+      <span class="backers-col">2,891</span>
+      <span class="price-col">$0.13</span>
+      <span class="change-col up">+4.2%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 8 -->
+    <div class="row" data-category="Environment" data-mcap="490000" data-backers="1634" data-price="0.17" data-change="6.8">
+      <span class="rank-col">8</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop" class="avatar" alt="Environment">
+        <div>
+          <strong>Environment</strong>
+          <span class="tagline">EcoAction · Ocean cleanup initiatives</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        EcoAction
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">38%</span>
+      <span class="mcap-col">$490K</span>
+      <span class="backers-col">1,634</span>
+      <span class="price-col">$0.17</span>
+      <span class="change-col up">+6.8%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 9 -->
+    <div class="row" data-category="Medical" data-mcap="450000" data-backers="1456" data-price="0.14" data-change="4.8">
+      <span class="rank-col">9</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?w=80&h=80&fit=crop" class="avatar" alt="Cancer">
+        <div>
+          <strong>Medical</strong>
+          <span class="tagline">Cancer Research · Advanced treatment programs</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        CancerFund
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">40%</span>
+      <span class="mcap-col">$450K</span>
+      <span class="backers-col">1,456</span>
+      <span class="price-col">$0.14</span>
+      <span class="change-col up">+4.8%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+    <!-- Mission 10 -->
+    <div class="row" data-category="Environment" data-mcap="410000" data-backers="1890" data-price="0.12" data-change="3.5">
+      <span class="rank-col">10</span>
+      <div class="cause-cell cause-col">
+        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=80&h=80&fit=crop" class="avatar" alt="Forest">
+        <div>
+          <strong>Environment</strong>
+          <span class="tagline">Reforestation · Plant 1M trees worldwide</span>
+        </div>
+      </div>
+      <span class="assigned-col">
+        Forest
+        <a href="https://x.com" target="_blank" class="x-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </span>
+      <span class="royalties-col">36%</span>
+      <span class="mcap-col">$410K</span>
+      <span class="backers-col">1,890</span>
+      <span class="price-col">$0.12</span>
+      <span class="change-col up">+3.5%</span>
+      <button class="support-btn action-col">Support</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-links">
+      <a href="#">Terms</a>
+      <a href="#">Mobile App</a>
+      <a href="#">API docs</a>
+      <a href="#">Community</a>
+      <a href="#">Support</a>
+    </div>
+    <div class="footer-copyright">
+      © 2026 Bags Holdings, Inc.
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="all-missions.js"></script>
+</body>
+</html>
